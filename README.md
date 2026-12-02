@@ -30,30 +30,38 @@
 
 **Backend:** FastAPI, Flask, REST APIs
 
-**Frontend:** React, TypeScript, JavaScript
-
 **Tools & Platforms:** Git, GitHub, Docker, VS Code, AWS
 
 ## Featured Projects
 
+### [FOLIO – Research Knowledge Assistant](https://github.com/vaibhav3792/research-knowledge-assistant)
+
+An AI-powered research assistant built using Retrieval-Augmented Generation (RAG). It enables users to upload PDF and TXT documents and ask questions grounded in their content through semantic retrieval and LLM-based answer generation.
+
+**Technologies:** Python, FastAPI, LangChain, Hugging Face, BGE Embeddings, ChromaDB, Groq, GPT-OSS-120B, SQLite
+
 ### [AI Blog Studio](https://github.com/vaibhav3792/ai-blog-studio)
+
 An agentic AI application built with LangGraph that generates researched technical articles using parallel section generation, visual generation, and streaming progress updates.
 
 **Technologies:** LangGraph, LangChain, Groq, Tavily, FastAPI, React, TypeScript
 
 ### [ReturnGuard AI](https://github.com/vaibhav3792/returnguard-ai)
+
 An ML-powered return abuse risk assessment system featuring cost-sensitive decision-making, chronological validation, explainable risk indicators, and a merchant dashboard.
 
 **Technologies:** CatBoost, Scikit-learn, FastAPI, Python
 
 ### [Smart Message Rewriter](https://github.com/vaibhav3792/smart-message-rewriter)
-A full-stack GenAI application that rewrites messages based on tone, length, and recipient while preserving the original meaning.
+
+A GenAI application that rewrites messages based on tone, length, and recipient while preserving the original meaning.
 
 **Technologies:** Groq, FastAPI, React, TypeScript
 
 [Live Demo](https://smart-message-rewriter.vercel.app/)
 
 ### [Student Performance Indicator](https://github.com/vaibhav3792/Student_Performance_Indicator)
+
 A machine learning application that predicts mathematics scores using student-related features and a trained regression pipeline.
 
 **Technologies:** Python, Scikit-learn, XGBoost, CatBoost, Flask
